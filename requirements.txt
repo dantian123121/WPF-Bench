@@ -1,0 +1,10 @@
+torch
+numpy
+pandas
+xarray
+tqdm
+PyYAML
+einops
+linear-attention-transformer
+netCDF4
+dask
