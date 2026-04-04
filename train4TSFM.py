@@ -6,9 +6,9 @@ import time
 import logging
 import argparse
 from torch.optim.lr_scheduler import CosineAnnealingLR, ReduceLROnPlateau
-from model import ModelFramework
+from model4TSFM import ModelFramework
 import config
-from dataset import WindPowerDataset
+from dataset4TSFM import WindPowerDataset
 from util import get_loss_function, calculate_metrics_global
 from tqdm import tqdm
 import json
